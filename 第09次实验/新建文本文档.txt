@@ -1,0 +1,1 @@
+python admission_sweep.py --seeds 10 --out exp09_local

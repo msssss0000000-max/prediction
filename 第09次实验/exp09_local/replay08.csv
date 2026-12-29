@@ -1,0 +1,5 @@
+﻿budget,policy,F_wait,end,peak_mib
+52,keep,8,64,49.828125
+52,trim,0,64,49.453125
+66,keep,0,64,62.28515625
+66,trim,0,64,49.453125
